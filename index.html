@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechMart - Solusi Teknologi Terbaru</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <i class="fas fa-shopping-cart"></i>
+                <span>TechMart</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Beranda</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#products" class="nav-link">Produk</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">Tentang</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Kontak</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#cart" class="nav-link cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Teknologi Masa Depan, <span class="highlight">Hari Ini</span></h1>
+            <p class="hero-description">
+                Temukan produk teknologi terbaru dengan kualitas terjamin dan harga terbaik hanya di TechMart.
+            </p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">Belanja Sekarang</a>
+                <a href="#about" class="btn btn-secondary">Pelajari Lebih Lanjut</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://img.freepik.com/premium-photo/modern-electronics-store-displaying-background_1144944-2060.jpg" alt="Gadget teknologi modern dengan desain elegan dan warna emas">
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">Produk <span class="highlight">Unggulan</span></h2>
+            <p class="section-subtitle">Temukan koleksi produk teknologi terbaru kami</p>
+            
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://www.apple.com/id/iphone-17-pro/images/overview/highlights/highlights_ios__empnwsdz698i_small_2x.jpg" alt="Smartphone premium dengan layar lengkung dan bezel tipis">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">iPhone 17 Pro</h3>
+                        <p class="product-description">Smartphone flagship dengan performa tinggi dan kamera canggih.</p>
+                        <div class="product-price">Rp 21.999.000</div>
+                        <button class="btn btn-add-cart">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://dlcdnwebimgs.asus.com/files/media/71a33ba1-1be2-44c1-9541-70b4c800abf8/v1/images/Strix_G16_KV_16x9.webp" aly="Laptop tipis dengan layar sentuh dan desain premium warna emas">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">ROG Strix G16</h3>
+                        <p class="product-description">Laptop gaming super tipis dengan prosesor terbaru dan baterai tahan lama.</p>
+                        <div class="product-price">Rp 28.999.000</div>
+                        <button class="btn btn-add-cart">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111987_sp808-apple-watch-series-5.png" alt="Smartwatch dengan tali kulit dan tampilan digital elegan">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Apple Watch Series 5</h3>
+                        <p class="product-description">Jam pintar dengan fitur kesehatan lengkap dan desain mewah.</p>
+                        <div class="product-price">12.691.599</div>
+                        <button class="btn btn-add-cart">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://resource.logitechg.com/w_797,c_limit,q_auto,f_auto,dpr_2.0/d_transparent.gif/content/dam/gaming/en/products/g733/g733-feature4-3.png?v=1" alt="Headphone nirkabel dengan desain over-ear dan finishing emas">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Logitech G733 Ultra-Lightweight</h3>
+                        <p class="product-description">Headphone nirkabel dengan noise cancellation dan kualitas suara terbaik.</p>
+                        <div class="product-price">Rp 3.599.000</div>
+                        <button class="btn btn-add-cart">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Tentang <span class="highlight">TechMart</span></h2>
+                    <p>TechMart adalah destinasi terpercaya untuk semua kebutuhan teknologi Anda. Sejak didirikan pada tahun 2010, kami telah berkomitmen untuk menyediakan produk teknologi terbaru dengan kualitas terbaik.</p>
+                    <p>Kami bekerja sama dengan merek-merek ternama dunia untuk menghadirkan produk inovatif yang dapat meningkatkan produktivitas dan gaya hidup digital Anda.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <div class="stat-number">50.000+</div>
+                            <div class="stat-label">Pelanggan Puas</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">200+</div>
+                            <div class="stat-label">Produk Berkualitas</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">10</div>
+                            <div class="stat-label">Tahun Pengalaman</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://png.pngtree.com/thumb_back/fw800/background/20230521/pngtree-commercial-electronics-store-of-many-screens-image_2667345.jpg" alt="Tim TechMart yang profesional dan ramah di toko modern">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Hubungi <span class="highlight">Kami</span></h2>
+            <p class="section-subtitle">Punya pertanyaan? Tim kami siap membantu Anda</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-details">
+                            <h3>Alamat</h3>
+                            <p>Jl. Teknologi No. 123, Jakarta Selatan</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-details">
+                            <h3>Telepon</h3>
+                            <p>+62 21 1234 5678</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-details">
+                            <h3>Email</h3>
+                            <p>info@techmart.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Nama Lengkap" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Alamat Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Pesan Anda" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="nav-brand">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span>TechMart</span>
+                    </div>
+                    <p>Menyediakan solusi teknologi terbaik untuk kebutuhan digital Anda.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Tautan Cepat</h3>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#products">Produk</a></li>
+                        <li><a href="#about">Tentang</a></li>
+                        <li><a href="#contact">Kontak</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Produk</h3>
+                    <ul>
+                        <li><a href="#">Smartphone</a></li>
+                        <li><a href="#">Laptop</a></li>
+                        <li><a href="#">Aksesori</a></li>
+                        <li><a href="#">Audio</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h3>Berlangganan Newsletter</h3>
+                    <p>Dapatkan informasi produk terbaru dan penawaran spesial</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Masukkan email Anda">
+                        <button type="submit">Berlangganan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
